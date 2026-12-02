@@ -34,9 +34,10 @@ h2 i{font-size:1.1em}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px 36px}
 .w{grid-column:1/-1}
 label.l{display:block;font:500 12px "JetBrains Mono",monospace;letter-spacing:.06em;color:var(--mute);margin-bottom:8px;text-transform:uppercase}
-input[type=text],input[type=email],input[type=tel],input[type=date],textarea{width:100%;background:transparent;border:0;border-bottom:1.5px solid var(--ink);font:400 19px "Host Grotesk",sans-serif;color:var(--ink);padding:6px 0 8px;outline:none;border-radius:0}
-textarea{min-height:110px;resize:vertical;line-height:1.5;background:repeating-linear-gradient(transparent 0 33px,rgba(10,10,10,.35) 33px 34px)}
-input:focus,textarea:focus{border-color:#d93a5c}
+input[type=text],input[type=email],input[type=tel],input[type=date],textarea{width:100%;background:rgba(255,255,255,.55);border:1.5px solid var(--ink);font:400 18px "Host Grotesk",sans-serif;color:var(--ink);padding:13px 14px;outline:none;border-radius:10px;-webkit-appearance:none;appearance:none}
+input::placeholder,textarea::placeholder{color:#8d7a82}
+textarea{min-height:120px;resize:vertical;line-height:1.5}
+input:focus,textarea:focus{border-color:#d93a5c;background:#fff}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chip{position:relative}
 .chip input{position:absolute;opacity:0;inset:0}
@@ -68,7 +69,7 @@ button:disabled{opacity:.6;cursor:default;transform:none}
 .msg{font:500 13px "JetBrains Mono",monospace;margin-top:16px;min-height:18px;color:#a1153f}
 .small{font:500 12px "JetBrains Mono",monospace;color:var(--mute);margin-top:22px;line-height:1.6}
 .foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:60px;font:500 13px "JetBrains Mono",monospace}
-@media (max-width:680px){.grid,.terms{grid-template-columns:1fr}.pay{flex-direction:column}.ttl p{text-align:left}}
+@media (max-width:680px){.wm{margin-top:26px}.wm .a{font-size:64px}.wm .b{font-size:74px}.wm .note{font-size:12px}.ttl{margin-top:26px}.sec{margin-top:34px}.grid,.terms{grid-template-columns:1fr}.pay{flex-direction:column}.ttl p{text-align:left}}
 @media print{
   @page{size:A4;margin:12mm}
   html,body{background:var(--pink)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -83,7 +84,7 @@ button:disabled{opacity:.6;cursor:default;transform:none}
 <form class="wrap" id="f" novalidate>
 <div class="top"><span>iş birliği formu ✶ 2026</span><a href="/">kevserworks.github.io</a></div>
 <div class="wm" aria-label="kevserworks"><span class="a">kevser</span><sup>®</sup><div class="row"><span class="note">grafik<br>tasarımcı —<br>istanbul</span><span class="b">works</span></div></div>
-<div class="ttl"><h1>birlikte <i>çalışalım.</i></h1><p>formu doldurun ve en alttaki <b>formu gönder</b> düğmesine basın.</p></div>
+<div class="ttl"><h1>birlikte <i>çalışalım.</i></h1><p>aşağıdaki alanları doldurun ve en alttaki <b>formu gönder</b> düğmesine basın ↓</p></div>
 
 <div class="sec"><div class="sh"><b>(01)</b><h2>müşteri <i>bilgileri</i></h2></div>
 <div class="grid">
