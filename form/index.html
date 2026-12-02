@@ -117,10 +117,10 @@ button:hover{transform:translateY(-1px)}
 <div class="t"><span class="n">✶ iletişim</span><h3>tek <i>kanal</i></h3><p>Geri bildirimler tek bir kişi üzerinden, yazılı olarak (e-posta / WhatsApp) iletilir. Yanıt süresi: iş günlerinde 24 saat.</p></div>
 </div></div>
 
-<div class="sec"><div class="sh"><b>(04)</b><h2>onay <i>ve imza</i></h2></div>
+<div class="sec"><div class="sh"><b>(04)</b><h2>onay</h2></div>
 <label class="chk"><input type="checkbox" id="onay" name="Koşullar onaylandı" value="Evet" required> Yukarıdaki çalışma koşullarını okudum ve kabul ediyorum. *</label>
 <div class="grid" style="margin-top:26px">
-<div><label class="l" for="imza">imza — adınızı yazın *</label><input type="text" id="imza" name="İmza" class="sig" required></div>
+<div><label class="l" for="imza">onaylayan — ad soyad *</label><input type="text" id="imza" name="Onaylayan" autocomplete="name" required></div>
 <div><label class="l" for="itarih">tarih</label><input type="date" id="itarih" name="Onay tarihi"></div>
 </div>
 <div class="btns"><button type="button" id="gonder">e-postayla gönder ↗</button><button type="button" class="o" id="pdf">pdf olarak kaydet ↓</button></div>
@@ -134,7 +134,7 @@ button:hover{transform:translateY(-1px)}
   const f=document.getElementById('f'), msg=document.getElementById('msg');
   const today=new Date().toISOString().slice(0,10); const it=document.getElementById('itarih'); if(!it.value) it.value=today;
   function check(){
-    const need=[['ad','ad soyad'],['mail','e-posta'],['tanim','iş tanımı'],['imza','imza']];
+    const need=[['ad','ad soyad'],['mail','e-posta'],['tanim','iş tanımı'],['imza','onaylayan ad soyad']];
     for(const [id,lab] of need){const el=document.getElementById(id); if(!el.value.trim()){el.focus();msg.textContent='lütfen '+lab+' alanını doldurun.';return false;}}
     const m=document.getElementById('mail'); if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim())){m.focus();msg.textContent='e-posta adresi hatalı görünüyor.';return false;}
     if(!document.getElementById('onay').checked){msg.textContent='lütfen çalışma koşullarını onaylayın.';return false;}
