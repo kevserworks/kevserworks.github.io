@@ -64,6 +64,7 @@ h3 i{font-size:1.1em}
 button{font:500 17px "Host Grotesk";border:1.5px solid var(--ink);background:var(--ink);color:var(--pink);padding:15px 26px;border-radius:999px;cursor:pointer}
 button.o{background:transparent;color:var(--ink)}
 button:hover{transform:translateY(-1px)}
+button:disabled{opacity:.6;cursor:default;transform:none}
 .msg{font:500 13px "JetBrains Mono",monospace;margin-top:16px;min-height:18px;color:#a1153f}
 .small{font:500 12px "JetBrains Mono",monospace;color:var(--mute);margin-top:22px;line-height:1.6}
 .foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:60px;font:500 13px "JetBrains Mono",monospace}
@@ -82,7 +83,7 @@ button:hover{transform:translateY(-1px)}
 <form class="wrap" id="f" novalidate>
 <div class="top"><span>iş birliği formu ✶ 2026</span><a href="/">kevserworks.github.io</a></div>
 <div class="wm" aria-label="kevserworks"><span class="a">kevser</span><sup>®</sup><div class="row"><span class="note">grafik<br>tasarımcı —<br>istanbul</span><span class="b">works</span></div></div>
-<div class="ttl"><h1>birlikte <i>çalışalım.</i></h1><p>formu doldurun, en altta <b>e-postayla gönder</b> ya da <b>pdf olarak kaydet</b>.</p></div>
+<div class="ttl"><h1>birlikte <i>çalışalım.</i></h1><p>formu doldurun ve en alttaki <b>formu gönder</b> düğmesine basın.</p></div>
 
 <div class="sec"><div class="sh"><b>(01)</b><h2>müşteri <i>bilgileri</i></h2></div>
 <div class="grid">
@@ -123,9 +124,9 @@ button:hover{transform:translateY(-1px)}
 <div><label class="l" for="imza">onaylayan — ad soyad *</label><input type="text" id="imza" name="Onaylayan" autocomplete="name" required></div>
 <div><label class="l" for="itarih">tarih</label><input type="date" id="itarih" name="Onay tarihi"></div>
 </div>
-<div class="btns"><button type="button" id="gonder">e-postayla gönder ↗</button><button type="button" class="o" id="pdf">pdf olarak kaydet ↓</button></div>
+<div class="btns"><button type="button" id="gonder">formu gönder ↗</button><button type="button" class="o" id="pdf">pdf olarak kaydet ↓</button></div>
 <p class="msg" id="msg" role="status" aria-live="polite"></p>
-<p class="small">Bu form taraflar arasındaki çalışma koşullarını özetler. Bilgileriniz yalnızca e-posta uygulamanız üzerinden kevserworks@gmail.com adresine iletilir; bu sayfa hiçbir veriyi kaydetmez.</p>
+<p class="small">Bu form taraflar arasındaki çalışma koşullarını özetler. Bilgileriniz FormSubmit aracılığıyla yalnızca kevserworks@gmail.com adresine iletilir; bu sayfada saklanmaz ve kimseyle paylaşılmaz.</p>
 </div>
 <div class="foot"><span>kevserworks@gmail.com</span><span>✶ @kevserworks ✶</span><span>teşekkürler</span></div>
 </form>
@@ -147,13 +148,26 @@ button:hover{transform:translateY(-1px)}
     if(!fd.get('Gizli proje')) rows.push('Gizli proje: Hayır');
     return rows.join('\n');
   }
-  document.getElementById('gonder').addEventListener('click',()=>{
+  const btn=document.getElementById('gonder');
+  btn.addEventListener('click',async()=>{
     if(!check()) return;
-    const ad=document.getElementById('ad').value.trim();
-    const sub='İş birliği formu — '+ad;
-    const body='Merhaba Kevser,\n\nİş birliği formunu doldurdum:\n\n'+summary()+'\n\nÇalışma koşullarını (%30 ön ödeme, kalan tutar teslim öncesi; teslim, portfolyo ve iletişim koşulları) okudum ve kabul ediyorum.\n';
-    location.href='mailto:kevserworks@gmail.com?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
-    msg.textContent='e-posta uygulamanız açılıyor; açılmazsa “pdf olarak kaydet” ile kaydedip kevserworks@gmail.com adresine gönderebilirsiniz.';
+    const fd=new FormData(f), data={};
+    for(const [k,v] of fd.entries()){ if(k==='Hizmet') continue; if(String(v).trim()) data[k]=v; }
+    data['Hizmetler']=fd.getAll('Hizmet').join(', ')||'-';
+    data['Gizli proje']=fd.get('Gizli proje')?'Evet':'Hayır';
+    data['Koşullar']='%30 ön ödeme, kalan teslim öncesi; teslim, portfolyo ve iletişim koşulları okundu ve kabul edildi.';
+    data._subject='Yeni iş birliği formu — '+document.getElementById('ad').value.trim();
+    data._template='table'; data._captcha='false'; data._replyto=document.getElementById('mail').value.trim();
+    btn.disabled=true; const t=btn.textContent; btn.textContent='gönderiliyor…'; msg.textContent='';
+    try{
+      const r=await fetch('https://formsubmit.co/ajax/kevserworks@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
+      const j=await r.json().catch(()=>({}));
+      if(r.ok && String(j.success)!=='false'){ msg.style.color='#0a0a0a'; msg.textContent='✶ teşekkürler! formunuz kevser’e iletildi.'; btn.textContent='gönderildi ✓'; return; }
+      throw new Error(j.message||r.status);
+    }catch(e){
+      msg.style.color=''; msg.textContent='gönderilemedi. lütfen tekrar deneyin ya da “pdf olarak kaydet” ile kaydedip kevserworks@gmail.com adresine gönderin.';
+      btn.disabled=false; btn.textContent=t;
+    }
   });
   document.getElementById('pdf').addEventListener('click',()=>{ if(check()) window.print(); });
 })();
