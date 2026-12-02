@@ -90,7 +90,6 @@ button:hover{transform:translateY(-1px)}
 <div><label class="l" for="firma">firma / marka</label><input type="text" id="firma" name="Firma" autocomplete="organization"></div>
 <div><label class="l" for="tel">telefon</label><input type="tel" id="tel" name="Telefon" autocomplete="tel"></div>
 <div><label class="l" for="mail">e-posta *</label><input type="email" id="mail" name="E-posta" autocomplete="email" required></div>
-<div class="w"><label class="l" for="fatura">fatura adresi / vergi bilgisi</label><input type="text" id="fatura" name="Fatura bilgisi"></div>
 </div></div>
 
 <div class="sec"><div class="sh"><b>(02)</b><h2>proje <i>kapsamı</i></h2></div>
@@ -104,22 +103,17 @@ button:hover{transform:translateY(-1px)}
 <label class="chip"><input type="checkbox" name="Hizmet" value="Diğer"><span>diğer</span></label>
 </div>
 <div class="grid" style="margin-top:28px">
-<div class="w"><label class="l" for="tanim">proje tanımı / beklentiler *</label><textarea id="tanim" name="Proje tanımı" required></textarea></div>
-<div><label class="l" for="dosya">teslim edilecek dosyalar &amp; adet</label><input type="text" id="dosya" name="Teslim dosyaları"></div>
-<div><label class="l" for="tarih">istenen teslim tarihi</label><input type="date" id="tarih" name="Teslim tarihi"></div>
-<div><label class="l" for="butce">bütçe / anlaşılan ücret</label><input type="text" id="butce" name="Ücret"></div>
-<div><label class="l" for="ref">referans / ilham kaynakları</label><input type="text" id="ref" name="Referanslar" placeholder="link ya da marka adı"></div>
+<div class="w"><label class="l" for="tanim">iş tanımı (kısaca) *</label><input type="text" id="tanim" name="İş tanımı" placeholder="örn. kafe için logo ve menü tasarımı" required></div>
+<div class="w"><label class="l" for="ozen">özen gösterilmesini istediğiniz noktalar (isteğe bağlı)</label><textarea id="ozen" name="Özen gösterilecek noktalar" placeholder="renk, yazı, ton, kaçınılması gerekenler… eklemek istediğiniz her şey"></textarea></div>
 </div></div>
 
 <div class="big2">çalışma <i>koşulları</i></div>
 <div class="sec" style="margin-top:36px"><div class="sh"><b>(03)</b><h2>nasıl <i>çalışıyoruz</i></h2></div>
 <div class="terms">
+<div class="t w"><span class="n">✶ ödeme</span><h3>güvenli <i>ödeme planı</i></h3><div class="pay"><div><strong>%30</strong><span>ÖN ÖDEME — ÇALIŞMA BAŞLANGICINDA</span></div><div><strong>kalan</strong><span>SON DOSYALAR TESLİM EDİLMEDEN ÖNCE</span></div></div><p style="margin-top:12px">Ödeme planı ve oranlar proje bazlı belirlenir.</p></div>
 <div class="t"><span class="n">✶ süreç</span><h3>brif, <i>taslak,</i> teslim</h3><p>Brif onaylandıktan sonra çalışma başlar. İlk taslaklar belirlenen tarihte paylaşılır; onaydan sonra son dosyalar hazırlanır.</p></div>
-<div class="t"><span class="n">✶ revizyon</span><h3><i>2 tur</i> revizyon dahil</h3><p>Ücrete <b>2 tur revizyon</b> dahildir. Ek revizyonlar ve kapsam dışı istekler ayrıca fiyatlandırılır.</p></div>
-<div class="t w"><span class="n">✶ ödeme</span><h3>güvenli <i>ödeme planı</i></h3><div class="pay"><div><strong>%50</strong><span>ÖN ÖDEME — ÇALIŞMA BAŞLANGICINDA</span></div><div><strong>%50</strong><span>KALAN — SON DOSYALAR TESLİM EDİLMEDEN ÖNCE</span></div></div></div>
 <div class="t"><span class="n">✶ teslim</span><h3>dosyalar <i>sizin</i></h3><p>Ödeme tamamlandığında son dosyalar (AI, PDF, PNG, JPG vb.) eksiksiz teslim edilir ve kullanım hakkı müşteriye geçer.</p></div>
 <div class="t"><span class="n">✶ portfolyo</span><h3>paylaşım <i>izni</i></h3><p>Tasarımcı, yayınlanan işi portfolyosunda paylaşabilir.</p><label class="chk"><input type="checkbox" id="gizli" name="Gizli proje" value="Evet"> bu proje gizli kalsın, portfolyoda paylaşılmasın</label></div>
-<div class="t"><span class="n">✶ iptal</span><h3>iptal <i>durumu</i></h3><p>Çalışma başladıktan sonra müşteri kaynaklı iptallerde ön ödeme iade edilmez; o ana kadar yapılan iş teslim edilir.</p></div>
 <div class="t"><span class="n">✶ iletişim</span><h3>tek <i>kanal</i></h3><p>Geri bildirimler tek bir kişi üzerinden, yazılı olarak (e-posta / WhatsApp) iletilir. Yanıt süresi: iş günlerinde 24 saat.</p></div>
 </div></div>
 
@@ -140,7 +134,7 @@ button:hover{transform:translateY(-1px)}
   const f=document.getElementById('f'), msg=document.getElementById('msg');
   const today=new Date().toISOString().slice(0,10); const it=document.getElementById('itarih'); if(!it.value) it.value=today;
   function check(){
-    const need=[['ad','ad soyad'],['mail','e-posta'],['tanim','proje tanımı'],['imza','imza']];
+    const need=[['ad','ad soyad'],['mail','e-posta'],['tanim','iş tanımı'],['imza','imza']];
     for(const [id,lab] of need){const el=document.getElementById(id); if(!el.value.trim()){el.focus();msg.textContent='lütfen '+lab+' alanını doldurun.';return false;}}
     const m=document.getElementById('mail'); if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim())){m.focus();msg.textContent='e-posta adresi hatalı görünüyor.';return false;}
     if(!document.getElementById('onay').checked){msg.textContent='lütfen çalışma koşullarını onaylayın.';return false;}
@@ -149,7 +143,7 @@ button:hover{transform:translateY(-1px)}
   function summary(){
     const fd=new FormData(f), rows=[], hz=fd.getAll('Hizmet');
     for(const [k,v] of fd.entries()){ if(k==='Hizmet'||!String(v).trim()) continue; rows.push(k+': '+v); }
-    rows.splice(5,0,'Hizmetler: '+(hz.length?hz.join(', '):'-'));
+    rows.splice(4,0,'Hizmetler: '+(hz.length?hz.join(', '):'-'));
     if(!fd.get('Gizli proje')) rows.push('Gizli proje: Hayır');
     return rows.join('\n');
   }
@@ -157,7 +151,7 @@ button:hover{transform:translateY(-1px)}
     if(!check()) return;
     const ad=document.getElementById('ad').value.trim();
     const sub='İş birliği formu — '+ad;
-    const body='Merhaba Kevser,\n\nİş birliği formunu doldurdum:\n\n'+summary()+'\n\nÇalışma koşullarını (2 tur revizyon, %50 ön ödeme / %50 teslim öncesi, teslim ve iptal koşulları) okudum ve kabul ediyorum.\n';
+    const body='Merhaba Kevser,\n\nİş birliği formunu doldurdum:\n\n'+summary()+'\n\nÇalışma koşullarını (%30 ön ödeme, kalan tutar teslim öncesi; teslim, portfolyo ve iletişim koşulları) okudum ve kabul ediyorum.\n';
     location.href='mailto:kevserworks@gmail.com?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
     msg.textContent='e-posta uygulamanız açılıyor; açılmazsa “pdf olarak kaydet” ile kaydedip kevserworks@gmail.com adresine gönderebilirsiniz.';
   });
