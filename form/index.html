@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iş birliği formu · kevserworks</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/meta/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--pink:#efcfdc;--ink:#0a0a0a;--mute:#5e4a53}
+html{background:var(--pink)}
+body{background:var(--pink);color:var(--ink);font-family:"Host Grotesk",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;padding:44px max(18px,4vw) 60px}
+.top{display:flex;justify-content:space-between;gap:12px;font:500 13px "JetBrains Mono",monospace}
+.top a{color:inherit}
+.wm{line-height:.78;margin-top:46px}
+.wm .a{font-weight:800;font-size:clamp(72px,14vw,150px);letter-spacing:-.075em}
+.wm sup{font:500 .16em "Host Grotesk";vertical-align:top;position:relative;top:.6em}
+.wm .row{display:flex;align-items:flex-end;gap:20px;padding-left:clamp(20px,10vw,110px)}
+.wm .b{font:italic 400 clamp(84px,16vw,176px) "Instrument Serif";letter-spacing:-.025em}
+.wm .note{font:500 15px/1.25 "Host Grotesk";padding-bottom:.9em}
+.ttl{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:14px;margin-top:46px;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.ttl h1{font-weight:700;font-size:clamp(34px,5vw,52px);letter-spacing:-.04em;line-height:1}
+.ttl h1 i,h2 i,h3 i{font-family:"Instrument Serif",serif;font-weight:400;font-style:italic;letter-spacing:-.01em}
+.ttl p{font:500 13px "JetBrains Mono",monospace;max-width:330px;text-align:right;line-height:1.6}
+.sec{margin-top:46px}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:22px}
+.sh b{font:500 15px "JetBrains Mono",monospace}
+h2{font-weight:700;font-size:clamp(26px,3.4vw,32px);letter-spacing:-.03em}
+h2 i{font-size:1.1em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px 36px}
+.w{grid-column:1/-1}
+label.l{display:block;font:500 12px "JetBrains Mono",monospace;letter-spacing:.06em;color:var(--mute);margin-bottom:8px;text-transform:uppercase}
+input[type=text],input[type=email],input[type=tel],input[type=date],textarea{width:100%;background:transparent;border:0;border-bottom:1.5px solid var(--ink);font:400 19px "Host Grotesk",sans-serif;color:var(--ink);padding:6px 0 8px;outline:none;border-radius:0}
+textarea{min-height:110px;resize:vertical;line-height:1.5;background:repeating-linear-gradient(transparent 0 33px,rgba(10,10,10,.35) 33px 34px)}
+input:focus,textarea:focus{border-color:#d93a5c}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0}
+.chip span{border:1.5px solid var(--ink);border-radius:999px;padding:10px 20px 10px 14px;font-size:17px;display:inline-flex;align-items:center;gap:10px;cursor:pointer;transition:background .15s,color .15s}
+.chip span:before{content:"";width:14px;height:14px;border:1.5px solid currentColor;border-radius:50%}
+.chip input:checked+span{background:var(--ink);color:var(--pink)}
+.chip input:checked+span:before{background:var(--pink)}
+.chip input:focus-visible+span{outline:2px solid #d93a5c;outline-offset:2px}
+.big2{font-weight:800;font-size:clamp(56px,9vw,92px);letter-spacing:-.06em;line-height:.88;margin-top:80px;padding-top:40px;border-top:2px solid var(--ink)}
+.big2 i{font:italic 400 1.12em "Instrument Serif";letter-spacing:-.02em}
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:30px 44px}
+.t{border-top:2px solid var(--ink);padding-top:16px}
+.t .n{font:500 13px "JetBrains Mono",monospace}
+h3{font-weight:700;font-size:25px;letter-spacing:-.025em;margin:8px 0}
+h3 i{font-size:1.1em}
+.t p{font-size:17px;line-height:1.5;color:#2b1f24}
+.pay{display:flex;gap:14px;margin-top:12px}
+.pay div{flex:1;background:var(--ink);color:var(--pink);padding:16px 18px;border-radius:4px}
+.pay strong{display:block;font-weight:800;font-size:40px;letter-spacing:-.04em;color:#fff}
+.pay span{font:500 12px "JetBrains Mono",monospace}
+.chk{display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.45;margin-top:14px;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:#0a0a0a;flex:none;margin-top:2px}
+.sig{font:italic 400 34px "Instrument Serif"!important}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+button{font:500 17px "Host Grotesk";border:1.5px solid var(--ink);background:var(--ink);color:var(--pink);padding:15px 26px;border-radius:999px;cursor:pointer}
+button.o{background:transparent;color:var(--ink)}
+button:hover{transform:translateY(-1px)}
+.msg{font:500 13px "JetBrains Mono",monospace;margin-top:16px;min-height:18px;color:#a1153f}
+.small{font:500 12px "JetBrains Mono",monospace;color:var(--mute);margin-top:22px;line-height:1.6}
+.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:60px;font:500 13px "JetBrains Mono",monospace}
+@media (max-width:680px){.grid,.terms{grid-template-columns:1fr}.pay{flex-direction:column}.ttl p{text-align:left}}
+@media print{
+  @page{size:A4;margin:12mm}
+  html,body{background:var(--pink)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .btns,.msg,.noprint{display:none!important}
+  .wrap{padding:0;max-width:none}
+  .big2{break-before:page;margin-top:0}
+  textarea{background:none}
+}
+</style>
+</head>
+<body>
+<form class="wrap" id="f" novalidate>
+<div class="top"><span>iş birliği formu ✶ 2026</span><a href="/">kevserworks.github.io</a></div>
+<div class="wm" aria-label="kevserworks"><span class="a">kevser</span><sup>®</sup><div class="row"><span class="note">grafik<br>tasarımcı —<br>istanbul</span><span class="b">works</span></div></div>
+<div class="ttl"><h1>birlikte <i>çalışalım.</i></h1><p>formu doldurun, en altta <b>e-postayla gönder</b> ya da <b>pdf olarak kaydet</b>.</p></div>
+
+<div class="sec"><div class="sh"><b>(01)</b><h2>müşteri <i>bilgileri</i></h2></div>
+<div class="grid">
+<div><label class="l" for="ad">ad soyad / yetkili *</label><input type="text" id="ad" name="Ad soyad" autocomplete="name" required></div>
+<div><label class="l" for="firma">firma / marka</label><input type="text" id="firma" name="Firma" autocomplete="organization"></div>
+<div><label class="l" for="tel">telefon</label><input type="tel" id="tel" name="Telefon" autocomplete="tel"></div>
+<div><label class="l" for="mail">e-posta *</label><input type="email" id="mail" name="E-posta" autocomplete="email" required></div>
+<div class="w"><label class="l" for="fatura">fatura adresi / vergi bilgisi</label><input type="text" id="fatura" name="Fatura bilgisi"></div>
+</div></div>
+
+<div class="sec"><div class="sh"><b>(02)</b><h2>proje <i>kapsamı</i></h2></div>
+<div class="chips" role="group" aria-label="hizmetler">
+<label class="chip"><input type="checkbox" name="Hizmet" value="Logo & kurumsal kimlik"><span>logo &amp; kurumsal kimlik</span></label>
+<label class="chip"><input type="checkbox" name="Hizmet" value="Sosyal medya tasarımı"><span>sosyal medya tasarımı</span></label>
+<label class="chip"><input type="checkbox" name="Hizmet" value="Afiş & basılı işler"><span>afiş &amp; basılı işler</span></label>
+<label class="chip"><input type="checkbox" name="Hizmet" value="Ambalaj & etiket"><span>ambalaj &amp; etiket</span></label>
+<label class="chip"><input type="checkbox" name="Hizmet" value="Web arayüzü"><span>web arayüzü</span></label>
+<label class="chip"><input type="checkbox" name="Hizmet" value="Sunum & katalog"><span>sunum &amp; katalog</span></label>
+<label class="chip"><input type="checkbox" name="Hizmet" value="Diğer"><span>diğer</span></label>
+</div>
+<div class="grid" style="margin-top:28px">
+<div class="w"><label class="l" for="tanim">proje tanımı / beklentiler *</label><textarea id="tanim" name="Proje tanımı" required></textarea></div>
+<div><label class="l" for="dosya">teslim edilecek dosyalar &amp; adet</label><input type="text" id="dosya" name="Teslim dosyaları"></div>
+<div><label class="l" for="tarih">istenen teslim tarihi</label><input type="date" id="tarih" name="Teslim tarihi"></div>
+<div><label class="l" for="butce">bütçe / anlaşılan ücret</label><input type="text" id="butce" name="Ücret"></div>
+<div><label class="l" for="ref">referans / ilham kaynakları</label><input type="text" id="ref" name="Referanslar" placeholder="link ya da marka adı"></div>
+</div></div>
+
+<div class="big2">çalışma <i>koşulları</i></div>
+<div class="sec" style="margin-top:36px"><div class="sh"><b>(03)</b><h2>nasıl <i>çalışıyoruz</i></h2></div>
+<div class="terms">
+<div class="t"><span class="n">✶ süreç</span><h3>brif, <i>taslak,</i> teslim</h3><p>Brif onaylandıktan sonra çalışma başlar. İlk taslaklar belirlenen tarihte paylaşılır; onaydan sonra son dosyalar hazırlanır.</p></div>
+<div class="t"><span class="n">✶ revizyon</span><h3><i>2 tur</i> revizyon dahil</h3><p>Ücrete <b>2 tur revizyon</b> dahildir. Ek revizyonlar ve kapsam dışı istekler ayrıca fiyatlandırılır.</p></div>
+<div class="t w"><span class="n">✶ ödeme</span><h3>güvenli <i>ödeme planı</i></h3><div class="pay"><div><strong>%50</strong><span>ÖN ÖDEME — ÇALIŞMA BAŞLANGICINDA</span></div><div><strong>%50</strong><span>KALAN — SON DOSYALAR TESLİM EDİLMEDEN ÖNCE</span></div></div></div>
+<div class="t"><span class="n">✶ teslim</span><h3>dosyalar <i>sizin</i></h3><p>Ödeme tamamlandığında son dosyalar (AI, PDF, PNG, JPG vb.) eksiksiz teslim edilir ve kullanım hakkı müşteriye geçer.</p></div>
+<div class="t"><span class="n">✶ portfolyo</span><h3>paylaşım <i>izni</i></h3><p>Tasarımcı, yayınlanan işi portfolyosunda paylaşabilir.</p><label class="chk"><input type="checkbox" id="gizli" name="Gizli proje" value="Evet"> bu proje gizli kalsın, portfolyoda paylaşılmasın</label></div>
+<div class="t"><span class="n">✶ iptal</span><h3>iptal <i>durumu</i></h3><p>Çalışma başladıktan sonra müşteri kaynaklı iptallerde ön ödeme iade edilmez; o ana kadar yapılan iş teslim edilir.</p></div>
+<div class="t"><span class="n">✶ iletişim</span><h3>tek <i>kanal</i></h3><p>Geri bildirimler tek bir kişi üzerinden, yazılı olarak (e-posta / WhatsApp) iletilir. Yanıt süresi: iş günlerinde 24 saat.</p></div>
+</div></div>
+
+<div class="sec"><div class="sh"><b>(04)</b><h2>onay <i>ve imza</i></h2></div>
+<label class="chk"><input type="checkbox" id="onay" name="Koşullar onaylandı" value="Evet" required> Yukarıdaki çalışma koşullarını okudum ve kabul ediyorum. *</label>
+<div class="grid" style="margin-top:26px">
+<div><label class="l" for="imza">imza — adınızı yazın *</label><input type="text" id="imza" name="İmza" class="sig" required></div>
+<div><label class="l" for="itarih">tarih</label><input type="date" id="itarih" name="Onay tarihi"></div>
+</div>
+<div class="btns"><button type="button" id="gonder">e-postayla gönder ↗</button><button type="button" class="o" id="pdf">pdf olarak kaydet ↓</button></div>
+<p class="msg" id="msg" role="status" aria-live="polite"></p>
+<p class="small">Bu form taraflar arasındaki çalışma koşullarını özetler. Bilgileriniz yalnızca e-posta uygulamanız üzerinden kevserworks@gmail.com adresine iletilir; bu sayfa hiçbir veriyi kaydetmez.</p>
+</div>
+<div class="foot"><span>kevserworks@gmail.com</span><span>✶ @kevserworks ✶</span><span>teşekkürler</span></div>
+</form>
+<script>
+(function(){
+  const f=document.getElementById('f'), msg=document.getElementById('msg');
+  const today=new Date().toISOString().slice(0,10); const it=document.getElementById('itarih'); if(!it.value) it.value=today;
+  function check(){
+    const need=[['ad','ad soyad'],['mail','e-posta'],['tanim','proje tanımı'],['imza','imza']];
+    for(const [id,lab] of need){const el=document.getElementById(id); if(!el.value.trim()){el.focus();msg.textContent='lütfen '+lab+' alanını doldurun.';return false;}}
+    const m=document.getElementById('mail'); if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim())){m.focus();msg.textContent='e-posta adresi hatalı görünüyor.';return false;}
+    if(!document.getElementById('onay').checked){msg.textContent='lütfen çalışma koşullarını onaylayın.';return false;}
+    msg.textContent=''; return true;
+  }
+  function summary(){
+    const fd=new FormData(f), rows=[], hz=fd.getAll('Hizmet');
+    for(const [k,v] of fd.entries()){ if(k==='Hizmet'||!String(v).trim()) continue; rows.push(k+': '+v); }
+    rows.splice(5,0,'Hizmetler: '+(hz.length?hz.join(', '):'-'));
+    if(!fd.get('Gizli proje')) rows.push('Gizli proje: Hayır');
+    return rows.join('\n');
+  }
+  document.getElementById('gonder').addEventListener('click',()=>{
+    if(!check()) return;
+    const ad=document.getElementById('ad').value.trim();
+    const sub='İş birliği formu — '+ad;
+    const body='Merhaba Kevser,\n\nİş birliği formunu doldurdum:\n\n'+summary()+'\n\nÇalışma koşullarını (2 tur revizyon, %50 ön ödeme / %50 teslim öncesi, teslim ve iptal koşulları) okudum ve kabul ediyorum.\n';
+    location.href='mailto:kevserworks@gmail.com?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
+    msg.textContent='e-posta uygulamanız açılıyor; açılmazsa “pdf olarak kaydet” ile kaydedip kevserworks@gmail.com adresine gönderebilirsiniz.';
+  });
+  document.getElementById('pdf').addEventListener('click',()=>{ if(check()) window.print(); });
+})();
+</script>
+</body>
+</html>
