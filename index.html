@@ -877,7 +877,6 @@ figure.gp { background: #f1ece6; display: grid; grid-template-columns: auto minm
           <p class="paint-lead">Bir iz bırak.</p>
           <p class="paint-sub">Paletten bir renk seç ve pencerenin içine çiz.</p>
           <div class="pw-acts"><a class="btn" href="#iletisim">iletişime geç →</a></div>
-          <p class="pw-msg" id="pwMsg">✶ çizimler kevserworks arşivine kaydedilir.</p>
         </div>
       </div>
     </div>
@@ -1930,30 +1929,7 @@ try { localStorage.removeItem('kw-mode'); } catch (e) {}
   cv.addEventListener('pointermove', e => { if (!down) return; const [x, y] = pos(e); ctx.strokeStyle = col; ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(x, y); ctx.stroke(); lx = x; ly = y; });
   const up = () => { down = false; }; cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
   document.getElementById('pwClear').addEventListener('click', () => ctx.clearRect(0, 0, cv.width, cv.height));
-  let drew = false, dirty = false, timer = null, sending = false;
-  const msg = document.getElementById('pwMsg');
-  if (!document.getElementById('pwFrame')) { const fr = document.createElement('iframe'); fr.name = 'pwFrame'; fr.id = 'pwFrame'; fr.hidden = true; fr.title = 'gönderim'; document.body.appendChild(fr); }
-  function post(auto) {
-    if (!drew || !dirty || sending) { return; }
-    sending = true; clearTimeout(timer);
-    const out = document.createElement('canvas'); out.width = cv.width; out.height = cv.height;
-    const o = out.getContext('2d'); o.fillStyle = '#fff'; o.fillRect(0, 0, out.width, out.height); o.drawImage(cv, 0, 0);
-    out.toBlob(b => {
-      const name = 'ziyaretçi';
-      const f = document.createElement('form');
-      f.action = 'https://formsubmit.co/kevserworks@gmail.com'; f.method = 'POST'; f.enctype = 'multipart/form-data'; f.target = 'pwFrame'; f.hidden = true;
-      const add = (n, v) => { const i = document.createElement('input'); i.type = 'hidden'; i.name = n; i.value = v; f.appendChild(i); };
-      add('Gönderen', name); add('Not', 'kevserworks.github.io çizim penceresinden gönderildi.'); add('_subject', 'Yeni çizim — ' + name); add('_captcha', 'false'); add('_template', 'table');
-      const fi = document.createElement('input'); fi.type = 'file'; fi.name = 'attachment';
-      try { const dt = new DataTransfer(); dt.items.add(new File([b], 'kevserworks-cizim.png', { type: 'image/png' })); fi.files = dt.files; } catch (e) {}
-      f.appendChild(fi); document.body.appendChild(f); f.submit(); setTimeout(() => f.remove(), 4000);
-      dirty = false; sending = false;
-    }, 'image/png');
-  }
-  cv.addEventListener('pointerdown', () => { drew = true; dirty = true; clearTimeout(timer); });
-  cv.addEventListener('pointerup', () => { clearTimeout(timer); timer = setTimeout(() => post(true), 6000); });
-  document.getElementById('pwClear').addEventListener('click', () => { if (dirty) post(true); drew = false; dirty = false; clearTimeout(timer); });
-  addEventListener('pagehide', () => { if (dirty) post(true); });
+
 
 })();
 
