@@ -556,7 +556,7 @@ document.documentElement.lang="tr";
 const COLORS={Beyaz:'#f5f5f2','Meşe':'#b3823f',Kahve:'#5b3a26',Antrasit:'#3a3f45',Gri:'#9aa3ab',Siyah:'#1c1f22'};
 const CATS=[
  {id:'elektrikli-kilitler',name:'Elektrikli Kilitler',img:'p-elektrikli-gri.jpg',photo:'elektrikli-kat6.jpg',d:'Elektrikli tirajlı kapı kilitleri diyafon veya butonla uzaktan, anahtarla da elle açılabilir. Gri ve siyah renk seçenekleri vardır.',uses:['Apartman ve site giriş kapıları','Bahçe kapıları','İş yeri giriş kapıları']},
- {id:'pencere-guvenlik-kilitleri',name:'Pencere Güvenlik Kilitleri',img:'p-dugmeli-beyaz.jpg',d:'Düğmeli ve çekmeli pencere güvenlik kilitleri, PVC ve alüminyum doğramalar için beyaz, meşe ve kahve renklerde üretilir.',uses:['Çocuk güvenliği için pencere açılımını sınırlama','Konut, okul ve ofis pencereleri','Beyaz, meşe ve kahve doğramalar']},
+ {id:'pencere-guvenlik-kilitleri',name:'Pencere Güvenlik Kilitleri',img:'p-dugmeli-beyaz.jpg',d:'Düğmeli ve çekmeli pencere güvenlik kilitleri, PVC ve alüminyum doğramalar için beyaz, meşe, kahve ve antrasit renklerde üretilir.',uses:['Çocuk güvenliği için pencere açılımını sınırlama','Konut, okul ve ofis pencereleri','Beyaz, meşe ve kahve doğramalar']},
  {id:'milli-aparatlar',name:'Kapı Güvenlik Aparatları',img:'p-kisa-milli-kilitsiz.jpg',photo:'milli-kat.jpg',d:'Asma kilitle kullanılan milli kapı güvenlik aparatları; tek başına veya asma kilitli set olarak sunulur. Depo, dükkân ve bahçe kapıları için uygundur.',uses:['Depo ve dükkân kapıları','Bahçe ve servis kapıları']},
  {id:'panik-bar',name:'Panik Bar',img:'p-panik-bar.jpg',photo:'panik-kat2.jpg',d:'Acil çıkış ve yangın kapıları için panik kolu. Kola basıldığında kapı içeriden anahtarsız açılır.',uses:['Acil çıkış kapıları','AVM, okul, hastane ve fabrikalar']},
  {id:'basmali-kapi-stoperi',name:'Basmalı Kapı Stoperi',img:'p-stoper-gri.jpg',photo:'stoper-kat3.jpg',d:'Ayakla basılarak kapıyı açık konumda sabitleyen stoperler. Standart ve sabit + stoplu modeller, beyaz ve gri renkte üretilir.',uses:['Ofis ve okul kapıları','Ticari alanlar']},
@@ -569,21 +569,18 @@ const PRODUCTS=[
  {id:'elektrikli-tirajli-kapi-kilidi',cat:'elektrikli-kilitler',name:'Elektrikli Tirajlı Kapı Kilidi',kind:'renk',
   b:['Diyafon veya butonla uzaktan açılır.','Anahtarla elle de açılabilir.','Tirajlı dil mekanizmasına sahiptir.','Bina giriş ve bahçe kapıları için uygundur.'],
   v:[{c:'Gri',code:'1010',img:'p-elektrikli-gri.jpg',ext:['p-elektrikli-gri-2.jpg','p-elektrikli-gri-kapida5.jpg','p-elektrikli-gri-kapida3.jpg']},{c:'Siyah',code:'1020',img:'p-elektrikli-antrasit.jpg',ext:['p-elektrikli-antrasit-ofis.jpg']}]},
- {id:'dugmeli-pencere-guvenlik-kilidi-beyaz',cat:'pencere-guvenlik-kilitleri',name:'Düğmeli Pencere Güvenlik Kilidi (Beyaz)',kind:null,
-  b:['Düğmeye basılarak kilitlenir.','Pencerenin istenmeden açılmasını önler.','Çocuk güvenliği için uygundur.','PVC ve alüminyum doğramalara uygundur.'],
-  v:[{c:null,code:'2010',img:'p-dugmeli-beyaz.jpg'}]},
- {id:'dugmeli-pencere-guvenlik-kilidi',cat:'pencere-guvenlik-kilitleri',name:'Düğmeli Pencere Güvenlik Kilidi (Kahve + Meşe)',kind:'renk',
-  b:['Düğmeye basılarak kilitlenir.','Pencerenin istenmeden açılmasını önler.','Çocuk güvenliği için uygundur.','Kahve ve meşe renkli doğramalara uygundur.'],
-  v:[{c:'Meşe',code:'2020',img:'p-dugmeli-mese.jpg',ext:['p-dugmeli-mese-oda.jpg','p-dugmeli-mese-bahce.jpg']},{c:'Kahve',code:'2030',img:'p-dugmeli-kahve.jpg'}]},
- {id:'cekmeli-pencere-guvenlik-kilidi',cat:'pencere-guvenlik-kilitleri',name:'Çekmeli Pencere Güvenlik Kilidi (Beyaz + Kahve + Meşe)',kind:'renk',
-  b:['Çekilerek açılır.','Pencere kanadını kapalı konumda tutar.','Çocuk güvenliği için uygundur.','PVC ve alüminyum doğramalara uygundur.'],
-  v:[{c:'Beyaz',code:'2010',img:'p-cekmeli-beyaz-2.jpg'},{c:'Kahve',code:'2030',img:'p-cekmeli-kahve.jpg'},{c:'Meşe',code:'2020',img:'p-cekmeli-mese.jpg'}]},
+ {id:'dugmeli-pencere-guvenlik-kilidi',cat:'pencere-guvenlik-kilitleri',name:'Düğmeli Pencere Güvenlik Kilidi',kind:'renk',
+  b:['Kafasında düğme vardır; düğmeye basılarak kilitlenir ve açılır.','Pencerenin istenmeden açılmasını önler.','Çocuk güvenliği için uygundur.','PVC ve alüminyum doğramalara uygundur.'],
+  v:[{c:'Beyaz',code:'2010',img:'p-dugmeli-beyaz.jpg',ext:['p-dugmeli-beyaz-pencerede.jpg']},{c:'Meşe',code:'2020',img:'p-dugmeli-mese-pencerede.jpg',ext:['p-dugmeli-mese-oda.jpg','p-dugmeli-mese-bahce.jpg']},{c:'Kahve',code:'2030',img:'p-dugmeli-kahve.jpg'},{c:'Antrasit',code:'2040',img:'p-dugmeli-antrasit.jpg'}]},
+ {id:'cekmeli-pencere-guvenlik-kilidi',cat:'pencere-guvenlik-kilitleri',name:'Çekmeli Pencere Güvenlik Kilidi',kind:'renk',
+  b:['Kafasında düğme yoktur; başlık çekilerek açılır.','Pencere kanadını kapalı konumda tutar.','Çocuk güvenliği için uygundur.','PVC ve alüminyum doğramalara uygundur.'],
+  v:[{c:'Beyaz',code:'2010',img:'p-cekmeli-beyaz-2.jpg'},{c:'Meşe',code:'2020',img:'p-cekmeli-mese.jpg',ext:['p-dugmeli-mese.jpg']},{c:'Kahve',code:'2030',img:'p-cekmeli-kahve.jpg',ext:['p-dugmeli-kahve-2.jpg']},{c:'Antrasit',code:'2040',img:'p-cekmeli-antrasit.jpg'}]},
  {id:'kapi-guvenlik-aparati',cat:'milli-aparatlar',name:'Kapı Güvenlik Aparatı',kind:'secenek',b:['Kapı ve kepenklerde asma kilitle kullanılan milli aparat.','Kısa ve uzun boy seçenekleri vardır.','Krom kaplama metal gövde.','Montaj cıvatalarıyla birlikte gelir.','Asma kilit dahil değildir.'],
   v:[{c:'Kısa Milli Aparat',code:'3010',img:'p-kisa-milli-kilitsiz.jpg'},{c:'Uzun Milli Aparat',code:'3010',img:'p-uzun-milli-kilitsiz.jpg'}]},
  {id:'kapi-guvenlik-aparati-kilitli',cat:'milli-aparatlar',name:'Kapı Güvenlik Aparatı (Kilitli)',kind:'secenek',b:['Milli aparat ve asma kilit bir arada, set olarak sunulur.','Kısa ve uzun boy seçenekleri vardır.','Krom kaplama metal gövde.','Anahtarlarıyla birlikte gelir.','Depo, dükkân ve bahçe kapıları için uygundur.'],
   v:[{c:'Kısa Milli Aparat ve Kilit',code:'3020',img:'p-kisa-milli.jpg',ext:['p-kisa-milli-kapida.jpg']},{c:'Uzun Milli Aparat ve Kilit',code:'3020',img:'p-uzun-milli.jpg'}]},
  {id:'panik-bar',cat:'panik-bar',name:'Panik Kolu – Panik Bar',kind:null,b:['Acil çıkış ve yangın kapıları için uygundur.','Kola basıldığında kapı içeriden anahtarsız açılır.','Yoğun kullanımlı binalar için uygundur.'],v:[{c:null,code:'6010',img:'p-panik-bar.jpg',ext:['p-panik-bar-kapida.jpg','p-panik-bar-kapida2.jpg']}]},
- {id:'basmali-kapi-stoperi',cat:'basmali-kapi-stoperi',name:'Basmalı Kapı Stoperi',kind:'renk',use:'stoper',note:'Tercihe göre <b>sabit + stoplu</b> modeli de mevcuttur: <b>YT 5110</b> Beyaz, <b>YT 5120</b> Gri. Sipariş verirken belirtiniz.',b:['Kapı kanadının alt kısmına iki vidayla monte edilir.','Ayakla basıldığında lastik uç zemine iner ve kapıyı açık konumda sabitler.','Mandala dokunulduğunda yay lastik ucu geri çeker, kapı serbest kalır.','Lastik uç zemini çizmez.','Beyaz ve gri renkleri vardır; tercihe göre sabit + stoplu modeli de sipariş edilebilir.'],v:[{c:'Gri',code:'5020',img:'p-stoper-gri.jpg',ext:['p-stoper-gri-kapida-y.jpg']},{c:'Beyaz',code:'5010',img:'p-stoper-beyaz.jpg',ext:['p-stoper-beyaz-kapida2.jpg','p-stoper-beyaz-kapida-y.jpg']}],alt:[{c:'Sabit + Stoplu – Beyaz',code:'5110'},{c:'Sabit + Stoplu – Gri',code:'5120'}]},
+ {id:'basmali-kapi-stoperi',cat:'basmali-kapi-stoperi',name:'Basmalı Kapı Stoperi',kind:'renk',note:'Tercihe göre <b>sabit + stoplu</b> modeli de mevcuttur: <b>YT 5110</b> Beyaz, <b>YT 5120</b> Gri. Sipariş verirken belirtiniz.',b:['Kapı kanadının alt kısmına monte edilir.','Ayakla basıldığında lastik uç zemine iner ve kapıyı açık konumda sabitler.','Mandala dokunulduğunda yay lastik ucu geri çeker, kapı serbest kalır.','Lastik uç zemini çizmez.','Beyaz ve gri renkleri vardır; tercihe göre sabit + stoplu modeli de sipariş edilebilir.'],v:[{c:'Gri',code:'5020',img:'p-stoper-gri.jpg',ext:['p-stoper-gri-kapida-y.jpg']},{c:'Beyaz',code:'5010',img:'p-stoper-beyaz.jpg',ext:['p-stoper-beyaz-kapida2.jpg','p-stoper-beyaz-kapida-y.jpg']}],alt:[{c:'Sabit + Stoplu – Beyaz',code:'5110'},{c:'Sabit + Stoplu – Gri',code:'5120'}]},
  {id:'mekanik-itme-yayi',cat:'mekanik-itme-yayi',name:'Mekanik İtme Yayı',kind:null,uses:[{t:'Apartman ve bina giriş kapıları',d:'Dış kapıların açık kalmasını önlemek için kapının üst kısmına monte edilir.'},{t:'Bahçe, avlu ve site kapıları',d:'Demir veya alüminyum bahçe kapılarında pratik bir kapatıcı olarak tercih edilir.'},{t:'Ofis, depo ve iç mekân kapıları',d:'Ahşap, PVC veya hafif metal kapılarda, hidrolik kapı kapatıcılara göre daha ekonomik ve basit bir alternatiftir.'},{t:'Sineklik kapıları',d:'Balkon ve teras sineklik kapılarının kendiliğinden kapanması için hafif versiyonları kullanılır.'}],b:['Açılan kapıyı yay kuvvetiyle kendiliğinden kapatır.','Kapının üst kısmına monte edilir.','Ahşap, PVC, demir, alüminyum ve hafif metal kapılara uygundur.','Hidrolik kapı kapatıcılara göre ekonomik ve basit bir alternatiftir.'],v:[{c:null,code:'4010',img:'p-itme-yayi.jpg'}]},
  {id:'oda-havalandirma-aparati',cat:'oda-havalandirma-aparati',name:'Oda Havalandırma Aparatı',kind:null,b:['Pencereyi aralık konumda sabitler.','Güvenli havalandırma sağlar.'],v:[{c:null,code:'8010',img:'p-havalandirma.jpg'}]},
  {id:'cam-kapi-kose-kilidi',cat:'cam-kose-kapi-kilidi',name:'Kapı Köşe Kilidi',kind:null,b:['Temperli cam kapılar için uygundur.','Kapı köşesine monte edilir.'],v:[{c:null,code:'9010',img:'p-cam-kose.jpg',ext:['p-cam-kose-vitrin4.jpg']}]},
@@ -597,7 +594,7 @@ const PRICES=[
  {n:2,t:'Mekanik İtme Yayı',ids:['mekanik-itme-yayi'],codes:['4010'],koli:40,f:'170,00'},
  {n:3,t:'Kapı Güvenlik Aparatı',ids:['kapi-guvenlik-aparati'],codes:['3010'],koli:25,f:'230,00'},
  {n:4,t:'Kapı Güvenlik Aparatı (Kilitli)',ids:['kapi-guvenlik-aparati-kilitli'],codes:['3020'],koli:25,f:null,lbl:'Teklif isteyin'},
- {n:5,t:'Düğmeli Pencere Güvenlik Kilidi (Beyaz)',ids:['dugmeli-pencere-guvenlik-kilidi-beyaz'],codes:['2010'],koli:120,f:'57,00'},
+ {n:5,t:'Düğmeli Pencere Güvenlik Kilidi (Beyaz)',ids:['dugmeli-pencere-guvenlik-kilidi'],codes:['2010'],koli:120,f:'57,00'},
  {n:6,t:'Düğmeli Pencere Güvenlik Kilidi (Kahve + Meşe)',ids:['dugmeli-pencere-guvenlik-kilidi'],codes:['2020','2030'],koli:150,f:'57,00'},
  {n:7,t:'Çekmeli Pencere Güvenlik Kilidi (Beyaz + Kahve + Meşe)',ids:['cekmeli-pencere-guvenlik-kilidi'],codes:['2010','2020','2030'],koli:120,f:'56,00'},
  {n:8,t:'Basmalı Kapı Stoperi (Sabit + Stoplu)',ids:['basmali-kapi-stoperi'],codes:['5110','5120'],koli:72,f:null,lbl:'Fiyat alın'},
@@ -658,7 +655,7 @@ const why=`<section class="why"><div class="c"><div class="box">
    <div class="acc">
     <details open><summary><svg class="ico"><use href="#i-star"/></svg>Kendi Atölyemizde Üretim<svg class="ch"><use href="#i-chev"/></svg></summary><p>Metal işleme, hassas üretim, kaynak ve montaj aynı çatı altında. Kaliteyi ve teslim süresini biz kontrol ederiz.</p></details>
     <details><summary><svg class="ico"><use href="#i-info"/></svg>Bayi ve Toptan Satış<svg class="ch"><use href="#i-chev"/></svg></summary><p>Hırdavat, nalbur ve doğrama firmalarına toptan fiyat ve düzenli tedarik. Fiyat listesi için teklif formunu doldurun.</p></details>
-    <details><summary><svg class="ico"><use href="#i-heart"/></svg>Doğramanıza Uygun Renkler<svg class="ch"><use href="#i-chev"/></svg></summary><p>Pencere güvenlik kilitleri beyaz, meşe ve kahve renklerinde üretilir.</p></details>
+    <details><summary><svg class="ico"><use href="#i-heart"/></svg>Doğramanıza Uygun Renkler<svg class="ch"><use href="#i-chev"/></svg></summary><p>Pencere güvenlik kilitleri beyaz, meşe, kahve ve antrasit renklerinde üretilir.</p></details>
    </div></div>
    <div class="vid" style="background:#fff;border:1px solid var(--line)"><img src="img/urun-ailesi.jpg" alt="YT Kilit ürün ailesi" loading="lazy" width="600" height="600" style="object-fit:contain"><span>YT Kilit ürün ailesi</span></div>
   </div></div></div></section>`;
@@ -737,8 +734,7 @@ function product(id){
      <h1>${esc(full)}</h1>
      <div class="code">Ürün Kodu: <b>YT ${v.code}</b></div>
      ${p.kind?`<div class="var"><span class="t">${vName(p)}: <span>${v.c}</span></span>${ctrl}</div>`:''}${p.note?`<p class="vnote">${p.note}</p>`:''}
-     ${priceBox(p,v)}
-     <div class="info"><svg class="ico"><use href="#i-info"/></svg><div><b>YT Kilit</b> markalı ürünün <b>fiyat ve stok</b> bilgisi için bizimle iletişime geçin. Bayi ve toptan alımlarınıza özel fiyat teklifleri ekibimiz tarafından sunulmaktadır.</div></div>
+     <div class="info"><svg class="ico"><use href="#i-info"/></svg><div><b>YT Kilit</b> markalı ürünün <b>fiyat ve stok</b> bilgisi için bizimle iletişime geçin. <b>Adede göre renk kaplama yapılır.</b> Bayi ve toptan alımlarınıza özel fiyat teklifleri ekibimiz tarafından sunulmaktadır.</div></div>
      <div class="qrow"><label for="qty">Adet</label><input id="qty" type="number" min="1" inputmode="numeric" placeholder="Örn. 100"></div>
      <button class="bigbtn" id="addQ"><svg class="ico" style="width:18px;height:18px"><use href="#i-list"/></svg>Teklif Listesine Ekle, Fiyat Al</button>
      <div class="two"><a class="o" href="#iletisim"><svg class="ico" style="width:18px;height:18px"><use href="#i-phone"/></svg>0212 567 87 58</a><a class="g" href="#iletisim"><svg class="ico" style="width:18px;height:18px"><use href="#i-mail"/></svg>Formu Doldurun, Size Dönelim</a></div>
@@ -812,7 +808,7 @@ function codeList(){
 }
 function yilmaz(){
   return pt('Yılmaz Tornacılık',[['Fason Torna']])+`<section class="sec"><div class="c two-col">
-   <div><img src="img/logo-yilmaz.png" alt="Yılmaz Tornacılık" width="900" height="196" style="height:56px;width:auto;margin-bottom:1.4rem">
+   <div>
     <h2 style="font-size:26px;margin-bottom:1rem">Teknik resminizi gönderin, parçanızı biz işleyelim.</h2>
     <p style="font-size:15px;line-height:1.9">1974'te iki matkapla imalata başlayan Yılmaz Tornacılık, bugün torna, freze, hidrolik ve eksantrik pres parkuruyla sanayiye özel parça ve seri imalat yapıyor. Teknik resimden malzeme seçimine kadar tüm süreçte yanınızdayız.</p>
     <div class="svc"><div><b>Özel Parça İmalatı</b><span>Teknik resme veya numuneye göre</span></div><div><b>Seri İmalat</b><span>Yüksek adetli, ölçü kontrollü</span></div><div><b>Hassas Torna ve Freze</b><span>Revolver ve torna tezgâhları</span></div><div><b>Pres, Kaynak ve Montaj</b><span>Hidrolik ve eksantrik pres</span></div></div>
@@ -848,7 +844,7 @@ function faq(){
   const Q=[['Nasıl sipariş verebilirim?','Ürün sayfasında rengi ya da seçeneği ve adedi belirleyip "Teklif Listesine Ekle" butonuna tıklayın, ardından teklif formunu gönderin. 0212 567 87 58 numarasından da sipariş verebilirsiniz.'],
    ['Bayi olabilir miyim?','Hırdavat, nalbur ve doğrama firmalarıyla çalışıyoruz. Teklif formunda konu olarak "Bayilik / toptan fiyat" seçin, fiyat listemizi iletelim.'],
    ['Ürün kodları ne işe yarar?','Her renk ve seçeneğin kendi kodu vardır. Siparişte kodu belirtmeniz yanlış ürün gönderimini önler. Tüm kodlar, Ürün Kod Listesi sayfasında yer alır.'],
-   ['Pencere kilitleri hangi renklerde var?','Düğmeli ve çekmeli pencere güvenlik kilitleri beyaz, meşe ve kahve renklerinde üretilir.'],
+   ['Pencere kilitleri hangi renklerde var?','Düğmeli ve çekmeli pencere güvenlik kilitleri beyaz, meşe, kahve ve antrasit renklerinde üretilir.'],
    ['Fason imalat için ne göndermeliyim?','Teknik resim veya numune yeterlidir. Adet ve malzeme bilgisini de eklerseniz fiyat ve termini daha hızlı veririz.'],
    ['Çalışma saatleriniz nedir?','Pazartesi–cuma 08:00–18:00 arası açığız. Cumartesi ve pazar kapalıyız.']];
   return pt('Sıkça Sorulan Sorular',[['Destek'],['Sıkça Sorulan Sorular']])+`<section class="sec"><div class="c"><div class="faq acc">${Q.map(([q,a],i)=>`<details${i?'':' open'}><summary><svg class="ico"><use href="#i-info"/></svg>${q}<svg class="ch"><use href="#i-chev"/></svg></summary><p>${a}</p></details>`).join('')}</div></div></section>`;
@@ -894,7 +890,7 @@ function render(){
   document.querySelectorAll('nav.m > a').forEach(a=>a.classList.toggle('cur',a.dataset.r===h));
   $('#ddU').classList.toggle('cur',h==='urunler'||h.startsWith('kategori-')||h.startsWith('urun-'));
   $('#ddD').classList.toggle('cur',h==='sss'||h==='kod-listesi');
-  $('#g1').classList.toggle('on',h!=='yilmaz-tornacilik');$('#g2').classList.toggle('on',h==='yilmaz-tornacilik');
+  $('#g1').classList.toggle('on',h!=='yilmaz-tornacilik');{const yz=h==='yilmaz-tornacilik',L=document.querySelector('#hdr .logo img');L.src=yz?'img/logo-yilmaz.png':'img/logo-ytkilit.png';L.alt=yz?'Yılmaz Tornacılık':'YT Kilit';L.width=yz?900:720;L.height=yz?196:226;document.querySelector('#hdr .logo').href=yz?'#yilmaz-tornacilik':'#anasayfa';}$('#g2').classList.toggle('on',h==='yilmaz-tornacilik');
 }
 /* Sayfa geçişi: bağlantıyı kendimiz yakalarız; telefon uygulamaları # bağlantılarını engellese de çalışır */
 let CUR='';
