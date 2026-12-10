@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>*,::before,::after{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>YT Kilit – Deneme Çalışması Web Sitesi</title>
+<title>YT Kilit – Deneme Çalışması Web Sitesi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap">
@@ -579,7 +580,7 @@ const PRODUCTS=[
  {id:'kapi-guvenlik-aparati-kilitli',cat:'milli-aparatlar',name:'Kapı Güvenlik Aparatı (Kilitli)',kind:'secenek',b:['Milli aparat ve asma kilit bir arada, set olarak sunulur.','Kısa ve uzun boy seçenekleri vardır.','Krom kaplama metal gövde.','Anahtarlarıyla birlikte gelir.','Depo, dükkân ve bahçe kapıları için uygundur.'],
   v:[{c:'Kısa Milli Aparat ve Kilit',code:'3020',img:'p-kisa-milli.jpg',ext:['p-kisa-milli-kapida.jpg']},{c:'Uzun Milli Aparat ve Kilit',code:'3020',img:'p-uzun-milli.jpg'}]},
  {id:'panik-bar',cat:'panik-bar',name:'Panik Kolu – Panik Bar',kind:null,b:['Acil çıkış ve yangın kapıları için uygundur.','Kola basıldığında kapı içeriden anahtarsız açılır.','Yoğun kullanımlı binalar için uygundur.'],v:[{c:null,code:'6010',img:'p-panik-bar.jpg',ext:['p-panik-bar-kapida.jpg','p-panik-bar-kapida2.jpg']}]},
- {id:'basmali-kapi-stoperi',cat:'basmali-kapi-stoperi',name:'Basmalı Kapı Stoperi',kind:'renk',note:'Tercihe göre <b>sabit + stoplu</b> modeli de mevcuttur: <b>YT 5110</b> Beyaz, <b>YT 5120</b> Gri. Sipariş verirken belirtiniz.',b:['Kapı kanadının alt kısmına monte edilir.','Ayakla basıldığında lastik uç zemine iner ve kapıyı açık konumda sabitler.','Mandala dokunulduğunda yay lastik ucu geri çeker, kapı serbest kalır.','Lastik uç zemini çizmez.','Beyaz ve gri renkleri vardır; tercihe göre sabit + stoplu modeli de sipariş edilebilir.'],v:[{c:'Gri',code:'5020',img:'p-stoper-gri.jpg',ext:['p-stoper-gri-kapida-3.jpg']},{c:'Beyaz',code:'5010',img:'p-stoper-beyaz.jpg',ext:['p-stoper-beyaz-kapida-4.jpg','p-stoper-beyaz-kapida-3.jpg']}],alt:[{c:'Sabit + Stoplu – Beyaz',code:'5110'},{c:'Sabit + Stoplu – Gri',code:'5120'}]},
+ {id:'basmali-kapi-stoperi',cat:'basmali-kapi-stoperi',name:'Basmalı Kapı Stoperi',kind:'renk',draw:'stoper',note:'<b>Adede göre renk kaplama yapılır.</b><br>Tercihe göre <b>sabit + stoplu</b> modeli de mevcuttur: <b>YT 5110</b> Beyaz, <b>YT 5120</b> Gri. Sipariş verirken belirtiniz.',b:['Kapı kanadının alt kısmına monte edilir.','Ayakla basıldığında lastik uç zemine iner ve kapıyı açık konumda sabitler.','Mandala dokunulduğunda yay lastik ucu geri çeker, kapı serbest kalır.','Lastik uç zemini çizmez.','Beyaz ve gri renkleri vardır; tercihe göre sabit + stoplu modeli de sipariş edilebilir.'],v:[{c:'Gri',code:'5020',img:'p-stoper-gri.jpg',ext:['p-stoper-gri-kapida-3.jpg']},{c:'Beyaz',code:'5010',img:'p-stoper-beyaz-2.jpg',ext:['p-stoper-beyaz-kapida-4.jpg','p-stoper-beyaz-kapida-3.jpg']}],alt:[{c:'Sabit + Stoplu – Beyaz',code:'5110'},{c:'Sabit + Stoplu – Gri',code:'5120'}]},
  {id:'mekanik-itme-yayi',cat:'mekanik-itme-yayi',name:'Mekanik İtme Yayı',kind:null,uses:[{t:'Apartman ve bina giriş kapıları',d:'Dış kapıların açık kalmasını önlemek için kapının üst kısmına monte edilir.'},{t:'Bahçe, avlu ve site kapıları',d:'Demir veya alüminyum bahçe kapılarında pratik bir kapatıcı olarak tercih edilir.'},{t:'Ofis, depo ve iç mekân kapıları',d:'Ahşap, PVC veya hafif metal kapılarda, hidrolik kapı kapatıcılara göre daha ekonomik ve basit bir alternatiftir.'},{t:'Sineklik kapıları',d:'Balkon ve teras sineklik kapılarının kendiliğinden kapanması için hafif versiyonları kullanılır.'}],b:['Açılan kapıyı yay kuvvetiyle kendiliğinden kapatır.','Kapının üst kısmına monte edilir.','Ahşap, PVC, demir, alüminyum ve hafif metal kapılara uygundur.','Hidrolik kapı kapatıcılara göre ekonomik ve basit bir alternatiftir.'],v:[{c:null,code:'4010',img:'p-itme-yayi.jpg'}]},
  {id:'oda-havalandirma-aparati',cat:'oda-havalandirma-aparati',name:'Oda Havalandırma Aparatı',kind:null,b:['Pencereyi aralık konumda sabitler.','Güvenli havalandırma sağlar.'],v:[{c:null,code:'8010',img:'p-havalandirma.jpg'}]},
  {id:'cam-kapi-kose-kilidi',cat:'cam-kose-kapi-kilidi',name:'Kapı Köşe Kilidi',kind:null,b:['Temperli cam kapılar için uygundur.','Kapı köşesine monte edilir.'],v:[{c:null,code:'9010',img:'p-cam-kose.jpg',ext:['p-cam-kose-vitrin4.jpg']}]},
@@ -742,6 +743,7 @@ function product(id){
     </div>
    </div>
    ${p.use?useCard(p,v,c):''}
+   ${p.draw?drawCard(p):''}
    <div class="wbox"><h3>Neden Bizi Tercih Etmelisiniz?</h3><p>1974'ten beri imalat yapan Yılmaz Tornacılık güvencesiyle İkitelli'deki kendi atölyemizde ürettiğimiz kapı ve pencere güvenlik ürünlerini bayilere toptan fiyatla sunuyoruz.</p><a class="b-pill" href="#iletisim">İletişime Geçin ${arrow}</a></div>
    <div class="card2"><div class="hd"><span class="ic"><svg><use href="#i-info"/></svg></span><h3>Ürün Bilgileri</h3></div>
     <div class="lines">YT KİLİT<br>${esc(p.name)}<br>YT ${v.code}${v.c?' – '+v.c:''}</div>
@@ -779,6 +781,61 @@ function stoperSVG(state,body){
        <circle cx="290" cy="170" r="13" fill="#0d588f"/><text x="290" y="175" text-anchor="middle" font-family="Barlow Semi Condensed, Arial, sans-serif" font-weight="700" font-size="15" fill="#fff">2</text>
        <path d="M200 252v-12" stroke="#0d588f" stroke-width="3" stroke-linecap="round"/><path d="M194 246l6-7 6 7" fill="none" stroke="#0d588f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`}
   </svg>`;
+}
+/* Teknik çizim (ölçüsüz, temsilî) */
+function stoperDrawing(){
+  const L='#0d3f66',C='#7d93a8';
+  const cl=(x1,y1,x2,y2)=>`<path d="M${x1} ${y1}H${x2}" stroke="${C}" stroke-width="1" stroke-dasharray="14 4 3 4" fill="none"/>`;
+  return `<svg class="tdraw" viewBox="0 0 680 420" role="img" aria-label="Basmalı kapı stoperi teknik çizimi: üstten ve yandan görünüş">
+   <rect x="1" y="1" width="678" height="418" fill="#fff" stroke="${L}" stroke-width="2"/>
+   <g fill="none" stroke="${L}" stroke-width="2" stroke-linejoin="round">
+    <!-- ÜSTTEN GÖRÜNÜŞ -->
+    <path d="M86 92H330V168H86Z"/>
+    <path d="M86 150h-26a14 14 0 0 1 0-28h26"/><circle cx="62" cy="136" r="6"/>
+    <path d="M330 150h26a14 14 0 0 0 0-28h-26"/><circle cx="354" cy="136" r="6"/>
+    <rect x="100" y="102" width="222" height="56" rx="8"/>
+    <path d="M100 116H322M100 144H322" stroke-width="1"/>
+    <rect x="120" y="98" width="16" height="64" rx="2"/>
+    <path d="M100 112H74a6 6 0 0 0-6 6v24a6 6 0 0 0 6 6h26"/>
+    <path d="M322 124H470V136H322"/>
+    <path d="M470 116h10l26-6v40l-26-6h-10z"/>
+    <!-- YANDAN GÖRÜNÜŞ -->
+    <path d="M50 330H360V342H50Z"/>
+    <rect x="100" y="282" width="222" height="48" rx="8"/>
+    <path d="M118 282V244a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v38"/>
+    <path d="M100 290H74a6 6 0 0 0-6 6v26a6 6 0 0 0 6 6h26"/>
+    <path d="M322 300H470V312H322"/>
+    <path d="M470 292h10l26-6v40l-26-6h-10z"/>
+    <path d="M62 330v12M354 330v12" stroke-width="1"/>
+   </g>
+   ${cl(40,130,520,130)}${cl(40,306,520,306)}
+   <g font-family="Barlow Semi Condensed, Arial, sans-serif" fill="${L}">
+    <text x="24" y="44" font-size="17" font-weight="700" letter-spacing="1">ÜSTTEN GÖRÜNÜŞ</text>
+    <text x="24" y="222" font-size="17" font-weight="700" letter-spacing="1">YANDAN GÖRÜNÜŞ</text>
+    <g font-size="13">
+     <path d="M530 268H664V404H530Z" fill="none" stroke="${C}"/>
+     <text x="542" y="290" font-weight="700">YT KİLİT</text>
+     <text x="542" y="310">Basmalı Kapı Stoperi</text>
+     <text x="542" y="330">YT 5010 / YT 5020</text>
+     <text x="542" y="358" fill="${C}">Ölçüsüz, temsilî</text>
+     <text x="542" y="376" fill="${C}">çizimdir.</text>
+    </g>
+    <g font-size="12" fill="${C}">
+     <text x="508" y="104" display="none"></text>
+     
+     <text x="112" y="86">Bırakma mandalı</text>
+     <text x="378" y="112">Pim</text>
+     <text x="462" y="100">Lastik uç</text>
+     <text x="26" y="380">Üst lastik</text><path d="M60 368L72 328" stroke="${C}" fill="none"/>
+     <text x="150" y="380">Gövde</text><path d="M168 368V332" stroke="${C}" fill="none"/>
+     <text x="230" y="380">Taban plakası</text><path d="M260 368V344" stroke="${C}" fill="none"/>
+    </g>
+   </g></svg>`;
+}
+function drawCard(p){
+  const svg=p.draw==='stoper'?stoperDrawing():'';
+  if(!svg) return '';
+  return `<div class="card2"><div class="hd"><span class="ic"><svg><use href="#i-tool"/></svg></span><h3>Teknik Çizim</h3></div><div class="tdw">${svg}</div></div>`;
 }
 function useCard(p,v,c){
   const body={Beyaz:'#f4f4f2',Gri:'#b7bdc4'}[v.c]||'#cfd5db';
@@ -961,5 +1018,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('.mp-o');if(b){L=
 if(!lb.classList.contains('on'))return;if(e.target.closest('.x')||e.target===lb)lb.classList.remove('on');else if(e.target.closest('.pv')){k=(k+L.length-1)%L.length;show()}else if(e.target.closest('.nx')){k=(k+1)%L.length;show()}});
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight'){k=(k+1)%L.length;show()}if(e.key==='ArrowLeft'){k=(k+L.length-1)%L.length;show()}});
 addEventListener('hashchange',()=>lb.classList.remove('on'));addEventListener('popstate',()=>lb.classList.remove('on'));})();</script>
-</body>
-</html>
+<style>.tdw{overflow:hidden}.tdraw{display:block;width:100%;max-width:760px;height:auto;margin:0 auto}</style>
+
+</body></html>
