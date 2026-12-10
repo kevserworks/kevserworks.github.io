@@ -506,10 +506,9 @@ form.q textarea{min-height:140px;resize:vertical}
   <nav class="m" id="nav">
     <a href="#anasayfa" data-r="anasayfa">Anasayfa</a>
     <div class="dd mega-dd" id="ddU"><button aria-expanded="false" aria-controls="mega">Ürünler <svg class="chev"><use href="#i-chev"/></svg></button><div class="drop mega" id="mega"></div></div>
-    <a href="#fiyat-listesi" data-r="fiyat-listesi">Fiyat Listesi</a>
     <a href="#yilmaz-tornacilik" data-r="yilmaz-tornacilik">Fason Torna</a>
     <a href="#hakkimizda" data-r="hakkimizda">Hakkımızda</a>
-    <div class="dd" id="ddD"><button aria-expanded="false">Destek <svg class="chev"><use href="#i-chev"/></svg></button><div class="drop"><a href="#fiyat-listesi">Fiyat Listesi</a><a href="#kod-listesi">Ürün Kod Listesi</a><a href="#iletisim">Teklif Formu</a></div></div>
+    <div class="dd" id="ddD"><button aria-expanded="false">Destek <svg class="chev"><use href="#i-chev"/></svg></button><div class="drop"><a href="#kod-listesi">Ürün Kod Listesi</a><a href="#iletisim">Teklif Formu</a></div></div>
     <a href="#iletisim" data-r="iletisim">İletişim</a>
   </nav>
   <button class="sbtn" id="sBtn" aria-label="Ürün ara" aria-expanded="false"><svg><use href="#i-search"/></svg></button>
@@ -533,7 +532,7 @@ form.q textarea{min-height:140px;resize:vertical}
         <span><svg class="ico"><use href="#i-mail"/></svg>info@yilmaztornacilik.com</span>
       </div></div>
       <div><h4>Kategoriler</h4><ul id="fc"></ul></div>
-      <div><h4>Bilgi Sayfaları</h4><ul><li><a href="#fiyat-listesi">Fiyat Listesi</a></li><li><a href="#kod-listesi">Ürün Kod Listesi</a></li><li><a href="#sss">Sıkça Sorulan Sorular</a></li><li><a href="#iletisim">Teklif Formu</a></li><li><a href="#iletisim">Bayilik Başvurusu</a></li></ul></div>
+      <div><h4>Bilgi Sayfaları</h4><ul><li><a href="#kod-listesi">Ürün Kod Listesi</a></li><li><a href="#sss">Sıkça Sorulan Sorular</a></li><li><a href="#iletisim">Teklif Formu</a></li><li><a href="#iletisim">Bayilik Başvurusu</a></li></ul></div>
       <div><h4>Hızlı Erişim</h4><ul><li><a href="#anasayfa">Anasayfa</a></li><li><a href="#urunler">Ürünler</a></li><li><a href="#hakkimizda">Hakkımızda</a></li><li><a href="#yilmaz-tornacilik">Yılmaz Tornacılık</a></li><li><a href="#iletisim">İletişim</a></li></ul></div>
     </div>
     <div class="disc">YT Kilit, Yılmaz Tornacılık'ın kapı ve pencere güvenlik ürünleri markasıdır. Tüm YT Kilit ürünleri İkitelli OSB'deki kendi atölyemizde üretilir. Yılmaz Tornacılık 1974'ten bu yana teknik resme göre özel parça ve seri imalat yapmaktadır.</div>
@@ -559,7 +558,7 @@ const CATS=[
  {id:'pencere-guvenlik-kilitleri',name:'Pencere Güvenlik Kilitleri',img:'p-dugmeli-beyaz.jpg',d:'Düğmeli ve çekmeli pencere güvenlik kilitleri, PVC ve alüminyum doğramalar için beyaz, meşe, kahve ve antrasit renklerde üretilir.',uses:['Çocuk güvenliği için pencere açılımını sınırlama','Konut, okul ve ofis pencereleri','Beyaz, meşe ve kahve doğramalar']},
  {id:'milli-aparatlar',name:'Kapı Güvenlik Aparatları',img:'p-kisa-milli-kilitsiz.jpg',photo:'milli-kat.jpg',d:'Asma kilitle kullanılan milli kapı güvenlik aparatları; tek başına veya asma kilitli set olarak sunulur. Depo, dükkân ve bahçe kapıları için uygundur.',uses:['Depo ve dükkân kapıları','Bahçe ve servis kapıları']},
  {id:'panik-bar',name:'Panik Bar',img:'p-panik-bar.jpg',photo:'panik-kat2.jpg',d:'Acil çıkış ve yangın kapıları için panik kolu. Kola basıldığında kapı içeriden anahtarsız açılır.',uses:['Acil çıkış kapıları','AVM, okul, hastane ve fabrikalar']},
- {id:'basmali-kapi-stoperi',name:'Basmalı Kapı Stoperi',img:'p-stoper-gri.jpg',photo:'stoper-kat3.jpg',d:'Ayakla basılarak kapıyı açık konumda sabitleyen stoperler. Standart ve sabit + stoplu modeller, beyaz ve gri renkte üretilir.',uses:['Ofis ve okul kapıları','Ticari alanlar']},
+ {id:'basmali-kapi-stoperi',name:'Basmalı Kapı Stoperi',img:'p-stoper-gri.jpg',photo:'stoper-kat4.jpg',d:'Ayakla basılarak kapıyı açık konumda sabitleyen stoperler. Standart ve sabit + stoplu modeller, beyaz ve gri renkte üretilir.',uses:['Ofis ve okul kapıları','Ticari alanlar']},
  {id:'mekanik-itme-yayi',name:'Mekanik İtme Yayı',img:'p-itme-yayi.jpg',d:'Kapının kendiliğinden kapanmasını sağlayan mekanik itme yayı. Kapının üst kısmına monte edilir; hidrolik kapı kapatıcılara göre ekonomik ve basit bir çözümdür.',uses:['Apartman ve bina giriş kapıları','Bahçe, avlu ve site kapıları','Ofis, depo ve iç mekân kapıları','Sineklik kapıları']},
  {id:'oda-havalandirma-aparati',name:'Oda Havalandırma Aparatı',img:'p-havalandirma.jpg',d:'Pencereyi aralık konumda güvenle sabitleyerek odanın havalanmasını sağlayan aparat.',uses:['Konut, otel ve ofis pencereleri']},
  {id:'cam-kose-kapi-kilidi',name:'Kapı Köşe Kilidi',img:'p-cam-kose.jpg',photo:'cam-kat4.jpg',d:'Temperli cam kapıların köşesine monte edilen kilit. Mağaza ve ofis cam kapıları için uygundur.',uses:['Mağaza ve ofis cam kapıları']},
@@ -580,7 +579,7 @@ const PRODUCTS=[
  {id:'kapi-guvenlik-aparati-kilitli',cat:'milli-aparatlar',name:'Kapı Güvenlik Aparatı (Kilitli)',kind:'secenek',b:['Milli aparat ve asma kilit bir arada, set olarak sunulur.','Kısa ve uzun boy seçenekleri vardır.','Krom kaplama metal gövde.','Anahtarlarıyla birlikte gelir.','Depo, dükkân ve bahçe kapıları için uygundur.'],
   v:[{c:'Kısa Milli Aparat ve Kilit',code:'3020',img:'p-kisa-milli.jpg',ext:['p-kisa-milli-kapida.jpg']},{c:'Uzun Milli Aparat ve Kilit',code:'3020',img:'p-uzun-milli.jpg'}]},
  {id:'panik-bar',cat:'panik-bar',name:'Panik Kolu – Panik Bar',kind:null,b:['Acil çıkış ve yangın kapıları için uygundur.','Kola basıldığında kapı içeriden anahtarsız açılır.','Yoğun kullanımlı binalar için uygundur.'],v:[{c:null,code:'6010',img:'p-panik-bar.jpg',ext:['p-panik-bar-kapida.jpg','p-panik-bar-kapida2.jpg']}]},
- {id:'basmali-kapi-stoperi',cat:'basmali-kapi-stoperi',name:'Basmalı Kapı Stoperi',kind:'renk',note:'Tercihe göre <b>sabit + stoplu</b> modeli de mevcuttur: <b>YT 5110</b> Beyaz, <b>YT 5120</b> Gri. Sipariş verirken belirtiniz.',b:['Kapı kanadının alt kısmına monte edilir.','Ayakla basıldığında lastik uç zemine iner ve kapıyı açık konumda sabitler.','Mandala dokunulduğunda yay lastik ucu geri çeker, kapı serbest kalır.','Lastik uç zemini çizmez.','Beyaz ve gri renkleri vardır; tercihe göre sabit + stoplu modeli de sipariş edilebilir.'],v:[{c:'Gri',code:'5020',img:'p-stoper-gri.jpg',ext:['p-stoper-gri-kapida-y.jpg']},{c:'Beyaz',code:'5010',img:'p-stoper-beyaz.jpg',ext:['p-stoper-beyaz-kapida2.jpg','p-stoper-beyaz-kapida-y.jpg']}],alt:[{c:'Sabit + Stoplu – Beyaz',code:'5110'},{c:'Sabit + Stoplu – Gri',code:'5120'}]},
+ {id:'basmali-kapi-stoperi',cat:'basmali-kapi-stoperi',name:'Basmalı Kapı Stoperi',kind:'renk',note:'Tercihe göre <b>sabit + stoplu</b> modeli de mevcuttur: <b>YT 5110</b> Beyaz, <b>YT 5120</b> Gri. Sipariş verirken belirtiniz.',b:['Kapı kanadının alt kısmına monte edilir.','Ayakla basıldığında lastik uç zemine iner ve kapıyı açık konumda sabitler.','Mandala dokunulduğunda yay lastik ucu geri çeker, kapı serbest kalır.','Lastik uç zemini çizmez.','Beyaz ve gri renkleri vardır; tercihe göre sabit + stoplu modeli de sipariş edilebilir.'],v:[{c:'Gri',code:'5020',img:'p-stoper-gri.jpg',ext:['p-stoper-gri-kapida-3.jpg']},{c:'Beyaz',code:'5010',img:'p-stoper-beyaz.jpg',ext:['p-stoper-beyaz-kapida-4.jpg','p-stoper-beyaz-kapida-3.jpg']}],alt:[{c:'Sabit + Stoplu – Beyaz',code:'5110'},{c:'Sabit + Stoplu – Gri',code:'5120'}]},
  {id:'mekanik-itme-yayi',cat:'mekanik-itme-yayi',name:'Mekanik İtme Yayı',kind:null,uses:[{t:'Apartman ve bina giriş kapıları',d:'Dış kapıların açık kalmasını önlemek için kapının üst kısmına monte edilir.'},{t:'Bahçe, avlu ve site kapıları',d:'Demir veya alüminyum bahçe kapılarında pratik bir kapatıcı olarak tercih edilir.'},{t:'Ofis, depo ve iç mekân kapıları',d:'Ahşap, PVC veya hafif metal kapılarda, hidrolik kapı kapatıcılara göre daha ekonomik ve basit bir alternatiftir.'},{t:'Sineklik kapıları',d:'Balkon ve teras sineklik kapılarının kendiliğinden kapanması için hafif versiyonları kullanılır.'}],b:['Açılan kapıyı yay kuvvetiyle kendiliğinden kapatır.','Kapının üst kısmına monte edilir.','Ahşap, PVC, demir, alüminyum ve hafif metal kapılara uygundur.','Hidrolik kapı kapatıcılara göre ekonomik ve basit bir alternatiftir.'],v:[{c:null,code:'4010',img:'p-itme-yayi.jpg'}]},
  {id:'oda-havalandirma-aparati',cat:'oda-havalandirma-aparati',name:'Oda Havalandırma Aparatı',kind:null,b:['Pencereyi aralık konumda sabitler.','Güvenli havalandırma sağlar.'],v:[{c:null,code:'8010',img:'p-havalandirma.jpg'}]},
  {id:'cam-kapi-kose-kilidi',cat:'cam-kose-kapi-kilidi',name:'Kapı Köşe Kilidi',kind:null,b:['Temperli cam kapılar için uygundur.','Kapı köşesine monte edilir.'],v:[{c:null,code:'9010',img:'p-cam-kose.jpg',ext:['p-cam-kose-vitrin4.jpg']}]},
@@ -881,7 +880,6 @@ function render(){
   else if(h==='yilmaz-tornacilik')html=yilmaz();
   else if(h==='hakkimizda')html=about();
   else if(h==='sss')html=faq();
-  else if(h==='fiyat-listesi')html=priceList();
   else if(h==='iletisim'){html=contact();after=initForm}
   else html=notFound();
   clearInterval(timer);
