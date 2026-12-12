@@ -509,7 +509,7 @@ form.q textarea{min-height:140px;resize:vertical}
     <div class="dd mega-dd" id="ddU"><button aria-expanded="false" aria-controls="mega">Ürünler <svg class="chev"><use href="#i-chev"/></svg></button><div class="drop mega" id="mega"></div></div>
     <a href="#yilmaz-tornacilik" data-r="yilmaz-tornacilik">Fason Torna</a>
     <a href="#hakkimizda" data-r="hakkimizda">Hakkımızda</a>
-    <div class="dd" id="ddD"><button aria-expanded="false">Destek <svg class="chev"><use href="#i-chev"/></svg></button><div class="drop"><a href="#kod-listesi">Ürün Kod Listesi</a><a href="#iletisim">Teklif Formu</a></div></div>
+    <div class="dd" id="ddD"><button aria-expanded="false">Destek <svg class="chev"><use href="#i-chev"/></svg></button><div class="drop"><a href="#kod-listesi">Ürün Kod Listesi</a><a href="#sss">Sıkça Sorulan Sorular</a></div></div>
     <a href="#iletisim" data-r="iletisim">İletişim</a>
   </nav>
   <button class="sbtn" id="sBtn" aria-label="Ürün ara" aria-expanded="false"><svg><use href="#i-search"/></svg></button>
@@ -533,7 +533,7 @@ form.q textarea{min-height:140px;resize:vertical}
         <span><svg class="ico"><use href="#i-mail"/></svg>info@yilmaztornacilik.com</span>
       </div></div>
       <div><h4>Kategoriler</h4><ul id="fc"></ul></div>
-      <div><h4>Bilgi Sayfaları</h4><ul><li><a href="#kod-listesi">Ürün Kod Listesi</a></li><li><a href="#sss">Sıkça Sorulan Sorular</a></li><li><a href="#iletisim">Teklif Formu</a></li><li><a href="#iletisim">Bayilik Başvurusu</a></li></ul></div>
+      <div><h4>Bilgi Sayfaları</h4><ul><li><a href="#kod-listesi">Ürün Kod Listesi</a></li><li><a href="#sss">Sıkça Sorulan Sorular</a></li></ul></div>
       <div><h4>Hızlı Erişim</h4><ul><li><a href="#anasayfa">Anasayfa</a></li><li><a href="#urunler">Ürünler</a></li><li><a href="#hakkimizda">Hakkımızda</a></li><li><a href="#yilmaz-tornacilik">Yılmaz Tornacılık</a></li><li><a href="#iletisim">İletişim</a></li></ul></div>
     </div>
     <div class="disc">YT Kilit, Yılmaz Tornacılık'ın kapı ve pencere güvenlik ürünleri markasıdır. Tüm YT Kilit ürünleri İkitelli OSB'deki kendi atölyemizde üretilir. Yılmaz Tornacılık 1974'ten bu yana teknik resme göre özel parça ve seri imalat yapmaktadır.</div>
@@ -541,7 +541,7 @@ form.q textarea{min-height:140px;resize:vertical}
   </div>
 </footer>
 
-<a class="fl l" href="#iletisim" aria-label="Teklif formu"><svg><use href="#i-phone"/></svg><span class="n" id="qN" hidden>0</span></a>
+<a class="fl l" href="tel:+902125678758" aria-label="Bizi arayın: 0212 567 87 58"><svg><use href="#i-phone"/></svg></a>
 <button class="fl r" id="upBtn" aria-label="Sayfanın başına dön"><svg><use href="#i-up"/></svg></button>
 
 <script>
@@ -657,7 +657,7 @@ const why=`<section class="why"><div class="c"><div class="box">
    <p>YT Kilit, kapı ve pencere güvenlik ürünlerini İstanbul İkitelli'deki kendi atölyesinde üreten yerli bir markadır. Ürün yelpazemizde elektrikli kilitler, pencere güvenlik kilitleri, panik barlar ve kapı aksesuarları bulunur. Markanın arkasında 1974'ten beri imalat yapan Yılmaz Tornacılık'ın tecrübesi var.</p>
    <div class="acc">
     <details open><summary><svg class="ico"><use href="#i-star"/></svg>Kendi Atölyemizde Üretim<svg class="ch"><use href="#i-chev"/></svg></summary><p>Metal işleme, hassas üretim, kaynak ve montaj aynı çatı altında. Kaliteyi ve teslim süresini biz kontrol ederiz.</p></details>
-    <details><summary><svg class="ico"><use href="#i-info"/></svg>Bayi ve Toptan Satış<svg class="ch"><use href="#i-chev"/></svg></summary><p>Hırdavat, nalbur ve doğrama firmalarına toptan fiyat ve düzenli tedarik. Fiyat listesi için teklif formunu doldurun.</p></details>
+    <details><summary><svg class="ico"><use href="#i-info"/></svg>Bayi ve Toptan Satış<svg class="ch"><use href="#i-chev"/></svg></summary><p>Hırdavat, nalbur ve doğrama firmalarına toptan fiyat ve düzenli tedarik. Fiyat listesi için bizi arayın: 0212 567 87 58.</p></details>
     <details><summary><svg class="ico"><use href="#i-heart"/></svg>Doğramanıza Uygun Renkler<svg class="ch"><use href="#i-chev"/></svg></summary><p>Pencere güvenlik kilitleri beyaz, meşe, kahve ve antrasit renklerinde üretilir.</p></details>
    </div></div>
    <div class="vid" style="background:#fff;border:1px solid var(--line)"><img src="img/urun-ailesi.jpg" alt="YT Kilit ürün ailesi" loading="lazy" width="600" height="600" style="object-fit:contain"><span>YT Kilit ürün ailesi</span></div>
@@ -739,10 +739,7 @@ function product(id){
      <div class="code">Ürün Kodu: <b>YT ${v.code}</b></div>
      ${p.kind?`<div class="var"><span class="t">${vName(p)}: <span>${v.c}</span></span>${ctrl}</div>`:''}${p.note?`<p class="vnote">${p.note}</p>`:''}
      <div class="info"><svg class="ico"><use href="#i-info"/></svg><div><b>YT Kilit</b> markalı ürünün <b>fiyat ve stok</b> bilgisi için bizimle iletişime geçin. <b>Adede göre renk kaplama yapılır.</b> Bayi ve toptan alımlarınıza özel fiyat teklifleri ekibimiz tarafından sunulmaktadır.</div></div>
-     <div class="qrow"><label for="qty">Adet</label><input id="qty" type="number" min="1" inputmode="numeric" placeholder="Örn. 100"></div>
-     <button class="bigbtn" id="addQ"><svg class="ico" style="width:18px;height:18px"><use href="#i-list"/></svg>Teklif Listesine Ekle, Fiyat Al</button>
-     <div class="two"><a class="o" href="#iletisim"><svg class="ico" style="width:18px;height:18px"><use href="#i-phone"/></svg>0212 567 87 58</a><a class="g" href="#iletisim"><svg class="ico" style="width:18px;height:18px"><use href="#i-mail"/></svg>Formu Doldurun, Size Dönelim</a></div>
-     <p class="added" id="added" hidden></p>
+     <div class="two"><a class="o" href="tel:+902125678758"><svg class="ico" style="width:18px;height:18px"><use href="#i-phone"/></svg>0212 567 87 58</a><a class="g" href="mailto:info@yilmaztornacilik.com"><svg class="ico" style="width:18px;height:18px"><use href="#i-mail"/></svg>E-posta Gönderin</a></div>
      <div class="share"><a href="https://wa.me/?text=${shareTxt}" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?quote=${shareTxt}" target="_blank" rel="noopener"><svg><use href="#i-share"/></svg>Facebook</a><a href="https://www.linkedin.com/feed/?shareActive=true&text=${shareTxt}" target="_blank" rel="noopener"><svg><use href="#i-share"/></svg>LinkedIn</a></div>
     </div>
    </div>
@@ -855,7 +852,7 @@ function useCard(p,v,c){
 function bindProduct(id){
   const p=PRODUCTS.find(x=>x.id===id);if(!p)return;
   document.querySelectorAll('.pd [data-vi]').forEach(b=>b.addEventListener('click',()=>{sel[p.id]=+b.dataset.vi;mainImg[p.id]=b.dataset.img||null;const y=scrollY;render();scrollTo(0,y)}));
-  $('#addQ').addEventListener('click',()=>{const vi=sel[p.id]||0;addQuote(p,vi,$('#qty').value.trim());const v=p.v[vi];const m=$('#added');m.hidden=false;m.textContent=`YT ${v.code} ${p.name}${v.c?' – '+v.c:''} teklif listenize eklendi (${QUOTE.length} ürün). Ürünler teklif formunda otomatik olarak görünecek.`});
+  $('#addQ')&&$('#addQ').addEventListener('click',()=>{const vi=sel[p.id]||0;addQuote(p,vi,$('#qty').value.trim());const v=p.v[vi];const m=$('#added');m.hidden=false;m.textContent=`YT ${v.code} ${p.name}${v.c?' – '+v.c:''} teklif listenize eklendi (${QUOTE.length} ürün). Ürünler teklif formunda otomatik olarak görünecek.`});
 }
 function codeList(){
   const rows=PRODUCTS.flatMap(p=>p.v.concat(p.alt||[]).map(v=>({p,v})));
@@ -901,8 +898,8 @@ function priceList(){
    </div></div></section>`;
 }
 function faq(){
-  const Q=[['Nasıl sipariş verebilirim?','Ürün sayfasında rengi ya da seçeneği ve adedi belirleyip "Teklif Listesine Ekle" butonuna tıklayın, ardından teklif formunu gönderin. 0212 567 87 58 numarasından da sipariş verebilirsiniz.'],
-   ['Bayi olabilir miyim?','Hırdavat, nalbur ve doğrama firmalarıyla çalışıyoruz. Teklif formunda konu olarak "Bayilik / toptan fiyat" seçin, fiyat listemizi iletelim.'],
+  const Q=[['Nasıl sipariş verebilirim?','Siparişlerinizi 0212 567 87 58 numaralı telefondan veya info@yilmaztornacilik.com adresine e-posta göndererek verebilirsiniz. Ürün kodunu ve adedi belirtmeniz yeterlidir.'],
+   ['Bayi olabilir miyim?','Hırdavat, nalbur ve doğrama firmalarıyla çalışıyoruz. Bizi arayın veya e-posta gönderin, fiyat listemizi iletelim.'],
    ['Ürün kodları ne işe yarar?','Her renk ve seçeneğin kendi kodu vardır. Siparişte kodu belirtmeniz yanlış ürün gönderimini önler. Tüm kodlar, Ürün Kod Listesi sayfasında yer alır.'],
    ['Pencere kilitleri hangi renklerde var?','Düğmeli ve çekmeli pencere güvenlik kilitleri beyaz, meşe, kahve ve antrasit renklerinde üretilir.'],
    ['Fason imalat için ne göndermeliyim?','Teknik resim veya numune yeterlidir. Adet ve malzeme bilgisini de eklerseniz fiyat ve termini daha hızlı veririz.'],
@@ -917,15 +914,9 @@ function contact(){
     <div><span class="ic"><svg><use href="#i-mail"/></svg></span><span><small>E-posta</small><span class="v">info@yilmaztornacilik.com</span></span></div>
     <div><span class="ic"><svg><use href="#i-clock"/></svg></span><span><small>Çalışma Saatleri</small><span class="v">Pazartesi–cuma, 08:00–18:00</span></span></div>
    </div>
-   <form class="q" id="qform" novalidate><h3>Formu Doldurun, Size Dönelim</h3>
-    <label>Ad Soyad<input id="f-ad" required autocomplete="name"></label>
-    <label>Firma<input id="f-firma" autocomplete="organization"></label>
-    <label>Telefon<input id="f-tel" type="tel" required autocomplete="tel"></label>
-    <label>Konu<select id="f-konu"><option>YT Kilit ürün teklifi</option><option>Bayilik / toptan fiyat</option><option>Fason torna / özel parça</option><option>Diğer</option></select></label>
-    <label class="full">Ürünler ve adetler<textarea id="f-mesaj" placeholder="Örn. YT 2010 Düğmeli Pencere Güvenlik Kilidi – Beyaz, 500 adet"></textarea></label>
-    <div class="full"><button class="b-pill" type="submit">Teklif İste ${arrow}</button></div>
-    <p class="note" id="fnote" hidden></p>
-   </form></div></section>`;
+   <div class="cta2"><h3>Teklif ve Sipariş İçin</h3><p>Ürün kodunu ve adedi belirterek bizi arayın veya e-posta gönderin. Bayi ve toptan fiyat listemizi iletelim.</p>
+    <a class="b-pill" href="tel:+902125678758"><svg class="ico" style="width:18px;height:18px"><use href="#i-phone"/></svg>0212 567 87 58</a>
+    <a class="b-out" href="mailto:info@yilmaztornacilik.com"><svg class="ico" style="width:18px;height:18px"><use href="#i-mail"/></svg>info@yilmaztornacilik.com</a></div></div></section>`;
 }
 function notFound(){return pt('Sayfa Bulunamadı',[['Sayfa Bulunamadı']])+`<section class="sec"><div class="c" style="text-align:center"><a class="b-out" href="#anasayfa">Anasayfaya Dön</a></div></section>`}
 
@@ -965,7 +956,7 @@ function initSlider(){
   d.forEach((b,k)=>b.onclick=()=>{go(k);clearInterval(timer)});
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>go(i+1),5000);
 }
-function initForm(){
+function initForm(){if(!$('#qform'))return;
   if(QUOTE.length)$('#f-mesaj').value=QUOTE.map(q=>`${q.label} – adet: ${q.qty}`).join('\n');
   if(subj){$('#f-konu').value=subj;subj=null}
   $('#qform').addEventListener('submit',e=>{e.preventDefault();const n=$('#fnote');n.hidden=false;
@@ -1024,4 +1015,5 @@ document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;i
 addEventListener('hashchange',()=>lb.classList.remove('on'));addEventListener('popstate',()=>lb.classList.remove('on'));})();</script>
 <style>.tdw{overflow:hidden}.tdraw{display:block;width:100%;max-width:760px;height:auto;margin:0 auto}</style>
 
+<style>.cta2{background:var(--soft,#f4f6f8);padding:2rem;display:flex;flex-direction:column;align-items:flex-start;gap:1rem;align-self:start}.cta2 h3{font-size:22px;color:var(--head)}.cta2 p{margin:0}.cta2 a{display:inline-flex;align-items:center;gap:.5rem}</style>
 </body></html>
